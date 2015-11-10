@@ -3,7 +3,7 @@ Please send pull requests if you like your scripts be included in the list.
 So far this list contain all Scripts and plugins that are host in GitHub, unto my knowledge.
 
 
-* [mekkablue Scripts](https://github.com/mekkablue/Glyphs-Scripts)
+* [mekkablue Scripts](https://github.com/mekkablue/Glyphs-Scripts) Very extensive list. It is a great resources to understand how certain things are done.
 * [schriftgestalt Scripts](https://github.com/schriftgestalt/Glyphs-Scripts)
 * [BelaFrank String Smash Scripts](https://github.com/BelaFrank/StringSmash)
 * [DeutschMark Glyphsapp Scripts](https://github.com/DeutschMark/Glyphsapp-Scripts)
