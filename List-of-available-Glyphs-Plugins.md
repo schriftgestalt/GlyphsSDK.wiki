@@ -33,7 +33,6 @@ Please send pull requests if you like your plugins be included in the list.
   * [Autopsy Plugin](https://github.com/schriftgestalt/Autopsy-Plugin)
   * [schriftgestalt  Expand Paths Preview Tool Plugin](https://github.com/schriftgestalt/Glyphs-Plugins)
   * [word-o-mat Plugin](https://github.com/schriftgestalt/word-o-mat)
-* [schriftgestalt](https://github.com/schriftgestalt/)
   * [TraceImage](https://github.com/schriftgestalt/Glyphs-Plugins/tree/master/TraceImage)
 * [Tosche](https://github.com/Tosche)
   * [BubbleKern](https://github.com/Tosche/BubbleKern)
