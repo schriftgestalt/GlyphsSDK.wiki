@@ -1,5 +1,7 @@
 Please send pull requests if you like your plugins be included in the list. 
 
+#### open source
+
 * [DeutschMark](https://github.com/DeutschMark)
   * [Glyphsapp Plugins](https://github.com/DeutschMark/Glyphsapp-Plugins)
 * [jenskutilek](https://github.com/jenskutilek)
@@ -31,9 +33,16 @@ Please send pull requests if you like your plugins be included in the list.
   * [Autopsy Plugin](https://github.com/schriftgestalt/Autopsy-Plugin)
   * [schriftgestalt  Expand Paths Preview Tool Plugin](https://github.com/schriftgestalt/Glyphs-Plugins)
   * [word-o-mat Plugin](https://github.com/schriftgestalt/word-o-mat)
+* [schriftgestalt](https://github.com/schriftgestalt/)
+  * [TraceImage](https://github.com/schriftgestalt/Glyphs-Plugins/tree/master/TraceImage)
 * [Tosche](https://github.com/Tosche)
   * [BubbleKern](https://github.com/Tosche/BubbleKern)
   * [Show Black Fill Plugin](https://github.com/Tosche/ShowBlackFill)
 * [Simon Cozens's](https://github.com/simoncozens)
   * [GlyphGit Plugin](https://github.com/simoncozens/GlyphsGit)
   * [ShowPathArea Plugin](https://github.com/simoncozens/GlyphsPlugins)
+
+#### commercial:
+
+* [Remix-Tools](http://remix-tools.com/glyphsapp)
+* [Speedpunk](https://www.yanone.de/typedesign/code/speedpunk/)
