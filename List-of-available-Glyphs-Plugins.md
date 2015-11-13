@@ -3,7 +3,15 @@ Please send pull requests if you like your plugins be included in the list.
 #### open source
 
 * [DeutschMark](https://github.com/DeutschMark)
-  * [Glyphsapp Plugins](https://github.com/DeutschMark/Glyphsapp-Plugins)
+  * [Show Smart Plumblines](https://github.com/DeutschMark/Show-Smart-Plumblines)
+  * [Uncover xHeight](https://github.com/DeutschMark/Uncover-xHeight)
+  * [Show Label Color](https://github.com/DeutschMark/Show-Label-Color)
+  * [Show Rotated](https://github.com/DeutschMark/Show-Rotated)
+  * [Show Node Count](https://github.com/DeutschMark/Show-Node-Count)
+  * [Show Next Master](https://github.com/DeutschMark/Show-Next-Master)
+  * [Show Siblings](https://github.com/DeutschMark/Show-Siblings)
+  * [Show Distance And Angle Of Nodes](https://github.com/DeutschMark/Show-Distance-And-Angle-Of-Nodes)
+  * [Show Kerning Group Reference](https://github.com/DeutschMark/Show-Kerning-Group-Reference)
 * [jenskutilek](https://github.com/jenskutilek)
   * [Curve-Equalizer](https://github.com/jenskutilek/Curve-Equalizer)
   * [RedArrow-Glyphs](https://github.com/jenskutilek/RedArrow-Glyphs)
