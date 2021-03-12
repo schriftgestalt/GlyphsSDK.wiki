@@ -130,4 +130,4 @@ $[hasCorners == true] # corners = corner components
 $[hasSpecialLayers == yes] # special layers = color, brace and bracket layers
 ```
 
-Those keys are form the Glyphs API. It would be good to standardize them.  
+Those keys are from the Glyphs API. It would be good to standardize them.  
