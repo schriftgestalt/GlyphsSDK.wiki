@@ -6,7 +6,7 @@ This is our suggestion for extending the .fea format and we would like to discus
 
 ## GSUB Feature Variations
 
-Example:
+This example shows two things: firstly, the `condition` syntax for _feature variations,_ and secondly, _preprocessor macros_ for hiding code from static or variable exports, respectively.
 
 ```text
 #ifdef VARIABLE
@@ -17,8 +17,6 @@ Example:
     sub won by won.boldcondensed;
 #endif
 ```
-
-This shows two things: firstly, the `condition` syntax for _feature variations,_ and secondly, _preprocessor macros_ for hiding code from static or variable exports, respectively.
 
 The `condition` rule defines one or more axis ranges for which the following `sub` rules apply. It only makes sense for variable font exports, and applies to all code that follows until another `condition` statement defines a new range, or until the preprocessor macro closes with `#endif`. A `condition` rule starts with the keyword `condition`, followed by one or more comma-separated axis ranges, and finished with a semicolon `;`. Each axis range needs a range minimum, followed by a less sign `<`, followed by the four-letter axis tag, followed by another less sign `<` and the range maximum. Range minima ad maxima are written in axis coordinates.
 
