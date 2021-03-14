@@ -22,7 +22,7 @@ The `condition` rule defines one or more axis ranges for which the following `su
 
 Lines between `#ifdef VARIABLE` and `#endif` will be considered only in variable font exports and hidden in static exports. Lines between `#ifndef VARIABLE` (note the additional `n` in `ifndef`) and `#endif` are used for static fonts only, and are hidden in variable exports.
 
-**Status:** already implemented in Glyphs 3 . For now, only the `VARIABLE` macro is defined, though other predefined and potentially also customised use cases are thinkable.
+> **Status:** already implemented in Glyphs 3 . For now, only the `VARIABLE` macro is defined, though other predefined and potentially also customised use cases are thinkable.
 
 
 
@@ -52,7 +52,7 @@ markClass [dieresiscomb] <anchor 191 517, (wght:180 wdth:12) 203 512, (wght:78 w
 markClass [dieresiscomb] <anchor 191 517, §Bold 203 512, §Cond 120 523> @mark_top;
 ```
 
-**Status:** will be implemented in Glyphs 3 soon.
+> **Status:** will be implemented in Glyphs 3 soon.
 
 
 
@@ -81,7 +81,7 @@ del a connector' b c;
 del @A @CONNECTORS' @B @C;
 ```
 
-**Status:** not yet implemented in Glyphs 3.
+> **Status:** not yet implemented in Glyphs 3.
 
 
 
@@ -103,7 +103,7 @@ swap a b' c' d e; # result: a c b d e
 swap a b' c d' e; # result: a d c b e
 ```
 
-**Status:** not yet implemented in Glyphs 3.
+> **Status:** not yet implemented in Glyphs 3.
 
 
 
@@ -134,7 +134,7 @@ pos @brackets <$pad 0 ${pad*2} 0>
 
 Inside a `${...}` structure, you can add calculations. For more examples and a detailed discussion, see the Glyphs tutorial ‘[Positioning with Number Values](https://glyphsapp.com/learn/positioning-with-number-values)’.
 
-**Status:** Number values are currently implemented in Glyphs for static font exports. More details in the [Tokens](https://glyphsapp.com/learn/tokens) tutorial.
+> **Status:** Number values are currently implemented in Glyphs for static font exports. More details in the [Tokens](https://glyphsapp.com/learn/tokens) tutorial.
 
 
 
@@ -186,4 +186,4 @@ $[hasSpecialLayers == yes] # special layers = color, brace and bracket layers
 
 Those keys are from the Glyphs API. We would be happy to standardize them.
 
-**Status:** implemented in Glyphs 3. More details in the [Tokens](https://glyphsapp.com/learn/tokens) tutorial.
+> **Status:** implemented in Glyphs 3. More details in the [Tokens](https://glyphsapp.com/learn/tokens) tutorial.
