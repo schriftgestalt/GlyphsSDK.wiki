@@ -6,7 +6,7 @@ This is our suggestion for extending the .fea format and we would like to discus
 
 ## GSUB Feature Variations
 
-This example shows two things: firstly, the `condition` syntax for _feature variations,_ and secondly, _preprocessor macros_ for hiding code from static or variable exports, respectively.
+This example shows two things: firstly, the `condition` syntax for _feature variations,_ and secondly, _preprocessor macros_ for hiding code from static or variable exports, respectively:
 
 ```text
 #ifdef VARIABLE
@@ -22,17 +22,22 @@ The `condition` rule defines one or more axis ranges for which the following `su
 
 Lines between `#ifdef VARIABLE` and `#endif` will be considered only in variable font exports and hidden in static exports. Lines between `#ifndef VARIABLE` (note the additional `n` in `ifndef`) and `#endif` are used for static fonts only, and are hidden in variable exports.
 
-This is already implemented. For now, only the `VARIABLE` macro is defined, though other predefined and potentially also customised use cases are thinkable.
+This is already implemented in Glyphs 3 . For now, only the `VARIABLE` macro is defined, though other predefined and potentially also customised use cases are thinkable.
 
 
 
 ## Variable GPOS
 
-This is an extension to the valueRecord syntax to specify values for different positions in the design space. The position is specified as a list of `axis tag:position` enclosed in parentheses, separated by spaces. Followed by a set for four numbers in the known format. To save typing and to keep it consisted, it is possible to use references. They are prefixed with a `§` and hold the definition of one master position. 
+The following is an extension to the value record syntax for specifying multiple value records for different positions in the design space. Inside the value record delimiters `<` and `>`, additional comma-separated value sets can be added after the default value set. Each additional value set is prefixed with a design space position. A design space position is enclosed in `(` and `)` parentheses and contains a space-separated list of `axistag:axisposition` pairs. Followed by a set of the four numbers in the known format.
 
 ```
 pos a b <10 0 10 0, (wght:180 wdth:12) 30 0 30 0, (wght:78 wdth:6) 25 0 25 0>;
+```
 
+For keeping things consistent more easily, it is possible to use _references._ They are prefixed with a `§` and hold the definition of one master position. 
+
+
+```
 §Bold = (wght:180 wdth:12);
 pos a b <10 0 10 0, §Bold 30 0 30 0, (wght:78 wdth:6) 25 0 25 0>;
 ```
