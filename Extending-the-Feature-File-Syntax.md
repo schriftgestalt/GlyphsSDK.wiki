@@ -1,10 +1,14 @@
 # Extending the Feature File Syntax in Glyphs
 
-The following extensions to the fea syntax are planed or are already implemented. This is our suggestion to extend the format and we like to discuss it with the community. We like the overall structure but are open to changes. 
+This is our suggestion for extending the .fea format and we would like to discuss it with the community. We like the overall structure, yet are open to changes. Some of the syntax extensions described here are already implemented in Glyphs 3.
 
-## GSUB Feature variations
 
-```python
+
+## GSUB Feature Variations
+
+Example:
+
+```text
 #ifdef VARIABLE
     condition 600 < wght < 900;
     sub dollar by dollar.bold;
@@ -14,9 +18,15 @@ The following extensions to the fea syntax are planed or are already implemented
 #endif
 ```
 
-The shows two things. The syntax for feature variations and preprocessor macros to hide the code from static font export. So you can use the same feature code. Of cause, you can also use `#ifndef VARIABLE` to have code that is only used for static fonts. For now, we only ‘define’ the `VARIABLE` macro, but there will be other use cases for this. 
+This shows two things: firstly, the `condition` syntax for _feature variations,_ and secondly, _preprocessor macros_ for hiding code from static or variable exports, respectively.
 
-This is already implemented.
+The `condition` rule defines one or more axis ranges for which the following `sub` rules apply. It only makes sense for variable font exports, and applies to all code that follows until another `condition` statement defines a new range, or until the preprocessor macro closes with `#endif`. A `condition` rule starts with the keyword `condition`, followed by one or more comma-separated axis ranges, and finished with a semicolon `;`. Each axis range needs a range minimum, followed by a less sign `<`, followed by the four-letter axis tag, followed by another less sign `<` and the range maximum. Range minima ad maxima are written in axis coordinates.
+
+Lines between `#ifdef VARIABLE` and `#endif` will be considered only in variable font exports and hidden in static exports. Lines between `#ifndef VARIABLE` (note the additional `n` in `ifndef`) and `#endif` are used for static fonts only, and are hidden in variable exports.
+
+This is already implemented. For now, only the `VARIABLE` macro is defined, though other predefined and potentially also customised use cases are thinkable.
+
+
 
 ## Variable GPOS
 
