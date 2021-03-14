@@ -34,12 +34,12 @@ The following is an extension to the value record syntax for specifying multiple
 pos a b <10 0 10 0, (wght:180 wdth:12) 30 0 30 0, (wght:78 wdth:6) 25 0 25 0>;
 ```
 
-For keeping things consistent more easily, it is possible to use _references._ They are prefixed with a `§` and hold the definition of one master position. 
-
+For keeping things consistent and for saving some typing, design space positions can be defined and reused in _references._ Reference names must be unique single words, and prefixed with a `§` section sign. References must be defined with the reference name, followed by an equals sign `=`, followed by the parenthesis structure for the design space coordinate as described above, and closed with a semicolon `;`:
 
 ```
 §Bold = (wght:180 wdth:12);
-pos a b <10 0 10 0, §Bold 30 0 30 0, (wght:78 wdth:6) 25 0 25 0>;
+§Cond = (wght:78 wdth:6);
+pos a b <10 0 10 0, §Bold 30 0 30 0, §Cond 25 0 25 0>;
 ```
 
 The same applies to anchor definitions:
@@ -48,10 +48,14 @@ The same applies to anchor definitions:
 markClass [dieresiscomb] <anchor 191 517, (wght:180 wdth:12) 203 512, (wght:78 wdth:6) 120 523> @mark_top;
 
 §Bold = (wght:180 wdth:12);
-markClass [dieresiscomb] <anchor 191 517, §Bold 203 512, (wght:78 wdth:6) 120 523> @mark_top;
+§Cond = (wght:78 wdth:6);
+markClass [dieresiscomb] <anchor 191 517, §Bold 203 512, §Cond 120 523> @mark_top;
 ```
 
-This will be implemented very soon.
+This will be implemented soon.
+
+
+
 
 ## New Keywords
 
